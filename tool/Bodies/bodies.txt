@@ -1,0 +1,30 @@
+hordika_matau_body.dds,Hordika Matau Body,Kongu
+hordika_vakama_body.dds,Hordika Vakama Body,Jaller
+hordika_whenua_body.dds,Hordika Whenua Body,Nuparu
+hordika_nokama_body.dds,Hordika Nokama Body,Hahli
+hordika_nuju_body.dds,Hordika Nuju Body,Matoro
+hordika_onewa_body.dds,Hordika Onewa Body,Hewkii
+kongu_default.dds,Default Kongu Body,Kongu
+jaller_default.dds,Default Jaller Body,Jaller
+nuparu_default.dds,Default Nuparu Body,Nuparu
+hahli_default.dds,Default Hahli Body,Hahli
+matoro_default.dds,Default Matoro Body,Matoro
+hewkii_default.dds,Default Hewkii Body,Hewkii
+okoto_lewa_body.dds,Okoto Lewa Body,Kongu
+okoto_tahu_body.dds,Okoto Tahu Body,Jaller
+okoto_pohatu_body.dds,Okoto Pohatu Body,Hewkii
+okoto_gali_body.dds,Okoto Gali Body,Hahli
+okoto_kopaka_body.dds,Okoto Kopaka Body,Matoro
+okoto_onua_body.dds,Okoto Onua Body,Nuparu
+voriki_body.dds,Voriki Body,Wildcard
+takanuva_body.dds,Takanuva Body,Wildcard
+gwp_tahu_body.dds,GWP Tahu Body,Jaller
+vnog_hewkii_body.dds,VNOG Hewkii Body,Hewkii
+sunny_hahli_body.dds,Sunny Hahli Body,Hahli
+silver_toa_body.dds,DS Silver Toa Body,Jaller
+mctoran_kongu_body.dds,McToran Kongu Body,Kongu
+mctoran_jaller_body.dds,McToran Jaller Body,Jaller
+mctoran_hewkii_body.dds,McToran Hewkii Body,Hewkii
+mctoran_hahli_body.dds,McToran Hahli Body,Hahli
+mctoran_matoro_body.dds,McToran Matoro Body,Matoro
+mctoran_nuparu_body.dds,McToran Nuparu Body,Nuparu

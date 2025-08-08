@@ -1,0 +1,37 @@
+kongu_movn.hgp,Kongu MOVN head,Kongu
+hordika_matau.hgp,Hordika Matau Head,Kongu
+hordika_vakama.hgp,Hordika Vakama Head,Jaller
+hordika_whenua.hgp,Hordika Whenua Head,Nuparu
+hordika_nokama.hgp,Hordika Nokama Head,Hahli
+hordika_onewa.hgp,Hordika Onewa Head,Hewkii
+hordika_nuju.hgp,Hordika Nuju Head,Matoro
+okoto_lewa.hgp,Okoto Lewa Head,Kongu
+okoto_tahu.hgp,Okoto Tahu Head,Jaller
+okoto_gali.hgp,Okoto Gali Head,Hahli
+okoto_pohatu.hgp,Okoto Pohatu Head,Hewkii
+okoto_onua.hgp,Okoto Onua Head,Nuparu
+okoto_kopaka.hgp,Okoto Kopaka Head,Matoro
+voriki.hgp,Voriki Head,Wildcard
+takanuva.hgp,Takanuva Head,Wildcard
+default_kongu.hgp,Default Kongu Head,Kongu
+default_jaller.hgp,Default Jaller Head,Jaller
+default_hahli.hgp,Default Hahli Head,Hahli
+default_hewkii.hgp,Default Hewkii Head,Hewkii
+default_nuparu.hgp,Default Nuparu Head,Nuparu
+default_matoro.hgp,Default Matoro Head,Matoro
+gwp_tahu.hgp,GWP Tahu Head,Jaller
+vnog_hewkii.hgp,VNOG Hewkii Head,Hewkii
+sunny_hahli.hgp,Sunny Hahli Head,Hahli
+silver_toa.hgp,DS Silver Toa Head,Jaller
+movn_kongu.hgp,MOVN Kongu Head,Kongu
+movn_jaller.hgp,MOVN Jaller Head,Jaller
+movn_hahli.hgp,MOVN Hahli Head,Hahli
+movn_hewkii.hgp,MOVN Hewkii Head,Hewkii
+movn_nuparu.hgp,MOVN Nuparu Head,Nuparu
+movn_matoro.hgp,MOVN Matoro Head,Matoro
+mctoran_kongu.hgp,McToran Kongu Head,Kongu
+mctoran_jaller.hgp,McToran Jaller Head,Jaller
+mctoran_hahli.hgp,McToran Hahli Head,Hahli
+mctoran_hewkii.hgp,McToran Hewkii Head,Hewkii
+mctoran_nuparu.hgp,McToran Nuparu Head,Nuparu
+mctoran_matoro.hgp,McToran Matoro Head,Matoro
